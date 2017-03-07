@@ -1,5 +1,3 @@
-**9 Tips for Choosing the Right Medical Transcription (MT) Partner for Your Practice**
-
 Medical practices big or small are dependent on timely and accurate medical transcription and need to be absolutely certain that their vocal dictations will be transcribed into accurate well-presented documents. Quality of the transcription or report is vital because it further impacts patient care, decisions by other doctors who are referred, as well as the insurance companies reviewing claims. Some practices still do engage secretaries for medical transcription while others have moved to Voice Recognition Software to digitally translate verbal dictation into the written word. Unfortunately, both systems require additional overseeing and verification as they do not assure error free reports -anon-negotiable in the medical field.  The third option gaining ground is outsourcing to third party. Today almost 75% of US healthcare companies are outsourcing work to other locations. 
 
 Outsourcing medical dictation has many advantage sand it is important to choose the right partner agency for this critical activity. Here are some pointers to help you make right decision.
